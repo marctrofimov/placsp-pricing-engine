@@ -1,0 +1,19 @@
+# Ignore data contents while keeping .gitkeep placeholders
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Secrets and local environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# Windows OS metadata
+Thumbs.db
+desktop.ini
+
+# VS Code workspace settings
+.vscode/
